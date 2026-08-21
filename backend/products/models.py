@@ -19,6 +19,7 @@ class Product(models.Model):
     selling_price = models.DecimalField(max_digits=12, decimal_places=2)
     
     # We keep minimum_stock here, but actual stock levels will be handled by the Inventory module later
+    current_stock = models.IntegerField(default=0)
     minimum_stock = models.PositiveIntegerField(default=0)
     is_active = models.BooleanField(default=True)
 
